@@ -323,3 +323,10 @@ test("legal copy reflects the implemented product and contact path", () => {
   assert.match(contact, /does not submit a web form/i);
   assert.doesNotMatch(contact, /<form|data-netlify|fetch\(/i);
 });
+
+
+test("analytics preferences open only when requested, not on first visit", () => {
+  assert.doesNotMatch(providerSource, /setIsOpen\(savedChoice\s*===\s*null\)/);
+  assert.match(providerSource, /setChoice\(savedChoice\);[\s\S]*?setIsOpen\(false\);[\s\S]*?setHydrated\(true\)/);
+  assert.match(providerSource, /const openPreferences = useCallback\(\(\) => \{[\s\S]*?setIsOpen\(true\)/);
+});

@@ -65,8 +65,9 @@ export default function PrivacyPolicy() {
               </p>
               <p>
                 You can remove localStorage and sessionStorage through browser
-                settings. Clearing site data may reset calculator values and cause the
-                analytics preference prompt to appear again. The{" "}
+                settings. Clearing site data may reset calculator values and your saved
+                analytics preference. Analytics remains off until you choose to enable it
+                using the footer preferences. The{" "}
                 <Link
                   to="/cookies"
                   className="cursor-pointer rounded font-semibold text-sky-800 underline underline-offset-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
