@@ -84,7 +84,8 @@ export function PHProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     const savedChoice = readAnalyticsConsent();
     setChoice(savedChoice);
-    setIsOpen(savedChoice === null);
+    // Keep analytics preferences user-initiated; never interrupt calculator use.
+    setIsOpen(false);
     setHydrated(true);
   }, []);
 
