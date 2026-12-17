@@ -13,3 +13,9 @@ Only then assign a release date. Keep just one independently useful scope per si
 [Recovery execution plan](https://github.com/suhas-sunder/rent-converter/blob/planning/rc2-recovery-2026-12/ai-issues/RENTCONVERTER_2_0_RECOVERY_EXECUTION.md). Keep independently useful slices moving; cumulative review branches are not release targets.
 
 Use the [shared exact release handoff](https://github.com/suhas-sunder/website-build-guidelines-for-personal-projects/blob/main/projects/release-readiness/scheduler-handoff.json) for existing publication ownership and exact due targets. This note does not activate a schedule or authorize a deployment. Carry this note into the next suitable build candidate during development; do not change an already locked release commit just to add it.
+
+## Finish built releases first
+
+All existing implemented scopes cleared build verification. Keep the tested R09 fallback explicitly unscheduled; no unresolved near-finished package was counted as new roadmap work.
+
+[Portfolio development priorities](https://github.com/suhas-sunder/website-build-guidelines-for-personal-projects/blob/main/projects/release-readiness/development-first.md).
