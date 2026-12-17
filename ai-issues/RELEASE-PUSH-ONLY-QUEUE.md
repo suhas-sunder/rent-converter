@@ -9,7 +9,7 @@ All scoped build, verification, dependencies, approvals, exact predecessor SHA a
 - W01/W02: already contained in main. Old refs `e2a6295` and `68bfad2` never publish again.
 - W03: integrated `eeefb701d21cb959520c3f3c70fc825424977fa5`; old head `5af2d23` superseded.
 - W04: accepted `release/2026-12-28-w04-integrated` @ `b1d91b7e45c9894fc1a2f05b76ca250c4e6c1d4a` from `eeefb701`; [evidence](https://github.com/suhas-sunder/rent-converter/blob/b1d91b7e45c9894fc1a2f05b76ca250c4e6c1d4a/ai-issues/RC-2026-12-28_W04_RELEASE_READY.md). Old head `2483d5f` superseded.
-- R04 W13/W14: staged software exists; W14 requires W04 due to calendar integration. Existing staged refs are inputs, not main promotion targets.
+- R04 W13/W14: accepted `release/2027-01-04-w13-w14-integrated` @ `979aeb38687b2602f468dfe23f333ad9d002860e`, expected predecessor `b1d91b7`. [Exact evidence](https://github.com/suhas-sunder/rent-converter/blob/979aeb38687b2602f468dfe23f333ad9d002860e/ai-issues/RC-2027-01-04_W13_W14_READY.md). W14 requires W04.
 - R05 W09/W10: regional work can be isolated; both have exact reviewed feature refs. Their patches contain no dependency on R04 features. Verify the precise ready candidate against its expected predecessor.
 - R06 W11/W12: W11 uses W03's actual paydays. W12's example and accessibility scope can be isolated if W11 is incomplete. Neither is certified from the raw historical branch.
 - R07/R08 P1 and R10–R14: roadmap scope, not an accepted implementation. No implementation-specific release refs found. R08 additionally requires full route mapping and protected-winner approval; R13 also requires feasibility/demand evidence.
