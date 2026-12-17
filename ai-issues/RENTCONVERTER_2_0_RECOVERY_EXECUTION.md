@@ -1,5 +1,7 @@
 # RentConverter 2.0 — recovery execution contract (revised 2026-12-14)
 
+> **Dec 17 owner restart:** W03 is published on `eeefb701d21cb959520c3f3c70fc825424977fa5`, live in Netlify deploy `6b23fe169837dbdaffdd44f1`. Do not replay. Thursday is now publication; Monday is development. W04 is READY for Dec 24 using verified remote `release/2026-12-28-w04-integrated` at `b1d91b7e45c9894fc1a2f05b76ca250c4e6c1d4a`, expected predecessor W03 `eeefb701d21cb959520c3f3c70fc825424977fa5`. [W04 evidence](https://github.com/suhas-sunder/rent-converter/blob/b1d91b7e45c9894fc1a2f05b76ca250c4e6c1d4a/ai-issues/RC-2026-12-28_W04_RELEASE_READY.md). No batches; later targets are provisional, not authority to replay old cumulative branches.
+
 ## December 17: publication queue correction
 
 December 17 was a Thursday preparation run, not production publication. The run reconfirmed W02 but did not finish preparing W03. W02 is already live at `f2d27cb88b8763aae620c1deab97eae4a1048a69`; never replay it. The old W03 (#5) candidate diverged from that live base by 4 candidate commits / 11 main commits and its exact-SHA preview did not cover the integration. W04 (#6) also diverged. These old PRs are development sources, not due release heads.
