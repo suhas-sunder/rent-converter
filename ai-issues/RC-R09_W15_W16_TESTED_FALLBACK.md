@@ -1,0 +1,5 @@
+# R09 W15/W16 tested fallback, not scheduled
+
+Expected predecessor `30270cf8fcd39cb49b927d8e19707ad53effaf63` (R06), only if no intervening release. The move-in worksheet and increase comparison are independent of P1/R07/R08. This branch is exact verified standalone integration of scopes 1c5ee1f and c1da4e3 from ea76372. Do not automatically publish early or use this old base after a P1 package; reconcile in development against whoever precedes it and verify just affected behavior before scheduling. Only the intended scheduled exact main push is a release.
+
+Development QA: 237 tests, typecheck, production static artifact (60 canonicals, 112 redirects, real 404 and no runtime), redirect and breadcrumb checks passed. 360px isolated Chromium with all off-origin traffic blocked reported $1,920 for first rent plus a refund-eligible deposit, and downloaded the actual compound increase scenario CSV. No Netlify preview or main push.
