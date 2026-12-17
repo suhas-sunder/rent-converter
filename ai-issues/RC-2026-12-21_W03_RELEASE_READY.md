@@ -1,0 +1,6 @@
+# W03 ready for December 21 (2026, Toronto)
+
+- Scope: PR #5's actual-payday reserve planner only; original reviewed source 5af2d234cd9a06b938c01271c2a6b740afd150e5. Reconciled against accepted W02 main f2d27cb88b8763aae620c1deab97eae4a1048a69. This record and the verified source are in the same commit, on release/2026-12-21-w03-integrated.
+- Development acceptance: clean npm ci; 178 tests passed, including W01/W02 and W03; typecheck, production build, static artifact audit (60 pages, 112 redirects, real 404, no server runtime), redirect and breadcrumb validation passed. Chromium 158 against local production output at 360 px, aborting all off-origin requests before navigation: actual keyboard Tab reached labeled scroll region, visible focus, ArrowRight reached final column, exact $9,007,199,254,740,991.99 retained, no page overflow.
+- No ad/consent config, URLs, protected routes, deployment settings or scheduled release dates changed. No hosted-preview spend or live ad check. The full PR aggregate is not the publication candidate.
+- On the scheduled day, non-force fast-forward main to this prepared release commit using the recorded base. No build or review at publish time; Netlify auto-deploy follows main. Reconcile genuine intervening changes on a new development candidate rather than retesting or merging live at release time.
