@@ -1,5 +1,11 @@
 # RentConverter 2.0 — recovery execution contract (revised 2026-12-14)
 
+## December 17: publication queue correction
+
+December 17 was a Thursday preparation run, not production publication. The run reconfirmed W02 but did not finish preparing W03. W02 is already live at `f2d27cb88b8763aae620c1deab97eae4a1048a69`; never replay it. The old W03 (#5) candidate diverged from that live base by 4 candidate commits / 11 main commits and its exact-SHA preview did not cover the integration. W04 (#6) also diverged. These old PRs are development sources, not due release heads.
+
+December 21 remains the next W03 **target**, not a publishing instruction without READY. The next publisher reads the matching exact READY entry in this record or a directly linked successor, including the tested remote release ref, full candidate and predecessor SHAs, test evidence, and approval. The existing Monday task must do only the non-force main push of that READY SHA and then confirm the automated Netlify result. The Thursday preparation task prepares and tests upcoming release branches only. No release-day rebase, first verification, review, analytics or general rescue. If not READY at least 48 hours ahead, keep the slice in Development and assign the fix; do not skip order or publish unrelated work. This timing supersedes older wording below; scopes and protected behavior are unchanged.
+
 Owner-directed replacement of the old 52-week product roadmap and fixed 60/112 route-count constraint. This is a build assignment, not evidence of implementation. Preserve historical documents as evidence; this plan governs new scope and release order. Codex builds on isolated branches; scheduled ChatGPT publisher alone publishes reviewed packages to main. No production changes from this planning branch.
 
 ## December 14 MCP corrective directive
